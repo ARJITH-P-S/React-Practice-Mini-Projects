@@ -42,6 +42,12 @@ function Navbar() {
           Calorie Calculator
           </Link>
         </li>
+
+         <li class="nav-item">
+          <Link to="/todo" className='text-decoration-none text-light'>
+          Todo App
+          </Link>
+        </li>
        
       </ul>
     </div>
